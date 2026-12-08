@@ -1,0 +1,49 @@
+# ---- Visual Studio ----
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# ---- Build output ----
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm64/
+[Ll]og/
+[Ll]ogs/
+publish/
+*.pdb
+*_wpftmp.*
+
+# ---- NuGet ----
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# ---- Rider / VS Code ----
+.idea/
+.vscode/
+*.sln.iml
+
+# ---- Test results ----
+TestResults/
+[Tt]est[Rr]esult*/
+coverage*.json
+coverage*.xml
+
+# ---- OS files ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ---- Claude Code local settings ----
+.claude/settings.local.json
